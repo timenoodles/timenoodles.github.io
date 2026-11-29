@@ -2,8 +2,6 @@
 title: "Lists"
 ---
 
-* *Best**
-
 ## Books
 
 ### 2026
@@ -31,6 +29,8 @@ title: "Lists"
 - Guwange; Arcade
 - Bloodstained: Ritual of the Night; PC
 - Vampire Crawlers; PC
+- Dungeon Encounters; PC
+- Shapez.io, PC
 
 ## Movies/TV
 
