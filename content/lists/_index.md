@@ -18,6 +18,43 @@ title: "Lists"
 - Yodo dono no nikki (淀どの日記); Inoue Yasushi
 - Everyday Things in Premodern Japan: The Hidden Legacy of Material Culture; Susan B. Hanley
 
+### 2025
+
+- Sceptical Essays; Bertrand Russell
+- The Conquest of Happiness; Bertand Russell
+- A Man for All Markets: From Las Vegas to Wall Street, How I Beat the Dealer and the Market; Edward O. Thorp
+- Designing Games: A Guide to Engineering Experiences; Tynan Sylvester
+
+### 2024
+
+- Riichi Book I; Daina Chiba
+- Indiscrete Thoughts; Gian-Carlo Rota
+- O Anel de Giges: uma fantasia ética; Eduardo Giannetti
+- How to Measure Anything: Finding the Value of "Intangibles" in Business; Douglas W. Hubbard
+- Japanese Woodblock Prints: Artists, Publishers and Masterworks: 1680 - 1900; Andreas Marks, Stephen Addiss
+- No Surrender: My Thirty-Year War; Onoda Hiro
+
+### 2023
+
+- Antifragile; Nassim Nicholas Taleb
+- Skin in the Game: The Hidden Asymmetries in Daily Life; Nassim Nicholas Taleb
+
+### 2022
+
+- Seeking Wisdom: From Darwin To Munger; Peter Bevelin
+- The Black Swan: The Impact of the Highly Improbable; Nassim Nicholas Taleb
+- The Ten Equations That Rule the World: And How You Can Use Them Too; David Sumpter
+- Models of a Man: Essays in Memory of Herbert A. Simon; James G. March
+- Squares and Sharps, Suckers and Sharks: The Science, Psychology & Philosophy of Gambling; Joseph Buchdahl
+- A Philosophy of Walking; Frédéric Gros
+
+### 2021
+
+- Murakami T: The T-Shirts I Love; Haruki Murakami
+- Japanese Proverbs: Wit and Wisdom: 200 Classic Japanese Sayings and Expressions; David Galef
+- Codes of the Underworld: How Criminals Communicate; Diego Gambetta
+- Musashi, Yoshikawa Eiji
+
 ## Games
 
 ### 2026
