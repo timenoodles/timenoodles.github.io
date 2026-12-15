@@ -46,3 +46,4 @@ title: "Lists"
 - The Honest Realtor (正直不動産); 2022
 - Sanctuary (サンクチュアリ -聖域-); 2023
 - Ryomaden (龍馬伝); 2010
+- Gag Manga Biyori (ギャグマンガ日); 2005
