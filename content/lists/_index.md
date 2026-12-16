@@ -17,6 +17,7 @@ title: "Lists"
 - The Invisible Actor; Oida Yoshi
 - Yodo dono no nikki (淀どの日記); Inoue Yasushi
 - Everyday Things in Premodern Japan: The Hidden Legacy of Material Culture; Susan B. Hanley
+- The Simplicity Shift: Innovative Design Tactics in a Corporate World; Scott Jenson
 
 ### 2025
 
