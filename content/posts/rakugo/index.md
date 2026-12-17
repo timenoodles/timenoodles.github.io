@@ -6,9 +6,18 @@ draft: false
 
 Research about Rakugo
 
-## Table of Contents
+## Summary
 
+* [Classical Stories](#Classical Stories)
 * [Anime/Manga](#Anime/Manga)
+* [Glossary](#Glossary)
+* [References](#References)
+
+## Classical Stories
+
+- Jugemu
+- Shibahama
+- Tokisoba
 
 ## Anime/Manga
 
@@ -16,3 +25,7 @@ Research about Rakugo
 - Akane Banashi
 - Fallen Words
 - Yugami-kun Tomodachi ga Inai
+
+## Glossary
+
+## References
