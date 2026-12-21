@@ -13,7 +13,7 @@ Research about Rakugo
 * [Glossary](#Glossary)
 * [References](#References)
 
-## Classical Stories
+## Classical_Stories
 
 - Jugemu
 - Shibahama
@@ -24,7 +24,7 @@ Research about Rakugo
 
 - [Joshiraku](https://en.wikipedia.org/wiki/Joshiraku); じょしらく
 - [Akane Banashi](https://en.wikipedia.org/wiki/Akane-banashi); あかね噺
-- [Fallen Words](https://en.wikipedia.org/wiki/Fallen_Words; 劇画寄席 芝浜
+- [Fallen Words](https://en.wikipedia.org/wiki/Fallen_Words); 劇画寄席 芝浜
 - [Yugami-kun Tomodachi ga Inai](https://en.wikipedia.org/wiki/Yugami-kun_ni_wa_Tomodachi_ga_Inai); 湯神くんには友達がいない
 - [Descending Stories: Showa Genroku Rakugo Shinju](https://en.wikipedia.org/wiki/Descending_Stories:_Showa_Genroku_Rakugo_Shinju); 昭和元禄落語心中
 
