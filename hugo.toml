@@ -2,6 +2,7 @@ baseURL = 'https://timenoodles.github.io/'
 locale = 'en-us'
 title = 'Kenji'
 theme = 'shibui'
+enableGitInfo = true
 
 [markup]
   [markup.goldmark.renderer]
@@ -26,7 +27,7 @@ theme = 'shibui'
   comments = false
   showtoc = true
   showreadingtime = true
-  showlastmod = false
+  showlastmod = true
 
 [params.author]
   name = "Kenji"

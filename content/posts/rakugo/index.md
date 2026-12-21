@@ -8,7 +8,7 @@ Research about Rakugo
 
 ## Summary
 
-* [Classical_Stories](#Classical Stories)
+* [Classical_Stories](#Classical_Stories)
 * [Anime/Manga](#Anime/Manga)
 * [Glossary](#Glossary)
 * [References](#References)
