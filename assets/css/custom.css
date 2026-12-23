@@ -1,10 +1,43 @@
 /* Custom styles for timenooles.github.io */
 /* Overrides theme shibui variables (loaded after main.css) */
+
+/* Self-hosted subset of Noto Sans JP (variable, weights 100-900).
+   Only Japanese glyphs are covered; the range is regenerated together with
+   the font by scripts/subset-jp-font.sh. */
+@font-face {
+  font-family: "Site JP";
+  src: url("/fonts/noto-sans-jp-subset.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+  /* jp-subset:start */
+  unicode-range: U+3001, U+3042, U+3044, U+3046, U+304B, U+304C, U+304F, U+3052, U+3053, U+3057, U+3058, U+3059, U+305F, U+3063, U+3066, U+3068, U+3069, U+306A, U+306B, U+306D, U+306E, U+306F, U+3072, U+3078, U+307F, U+3082, U+3084, U+3087, U+3089, U+308B, U+3093, U+30A2, U+30A4, U+30AC, U+30AE, U+30AF, U+30B0, U+30B5, U+30BA, U+30C1, U+30D3, U+30DC, U+30DE, U+30DF, U+30E3, U+30E5, U+30EA, U+30F3, U+30FC, U+4E09, U+4E0D, U+4E2D, U+4EE3, U+4F1D, U+4FFA, U+5143, U+5175, U+5287, U+52D5, U+53CB, U+548C, U+567A, U+57DF, U+5B98, U+5BC4, U+5DDD, U+5E2B, U+5E2D, U+5FB7, U+5FC3, U+65E5, U+662D, U+6B63, U+6D5C, U+6DC0, U+6E6F, U+72F8, U+7523, U+753B, U+76F4, U+795E, U+7984, U+8056, U+829D, U+843D, U+8475, U+885B, U+8A00, U+8A18, U+8A9E, U+8CFD, U+8ECD, U+9054, U+99AC, U+9E92, U+9E9F, U+9F8D, U+FF1F;
+  /* jp-subset:end */
+}
+
 :root {
   --font-size-base: 1.25rem;
   --font-size-small: 1.1rem;
   --font-size-code: 1.25rem;
+
+  /* Keep generic monospace first so `ch` widths and the Latin look stay
+     unchanged; Japanese glyphs fall through to Site JP and then to system
+     Japanese fonts for characters not present in the subset. */
+  --font-family-jp: "Site JP", "Hiragino Sans", "Hiragino Kaku Gothic ProN",
+    "Yu Gothic", "Meiryo", sans-serif;
+  --font-family-mono: monospace, var(--font-family-jp);
+
+  /* Comfortable reading rhythm for kanji/kana without changing spacing vars */
+  --line-height-base: 1.7;
 }
+
+body {
+  line-height: var(--line-height-base);
+  line-break: strict;
+}
+
+/* Japanese spans are tagged with lang="ja" in Markdown for accessibility;
+   typography is inherited from the body stack above. */
 
 /* Remove a numeração automática dos títulos (#), mantendo o espaçamento */
 h2:not(.manual-number)::before,
