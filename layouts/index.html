@@ -4,7 +4,7 @@
     <tbody>
       {{ range (where site.RegularPages "Section" "posts").ByDate.Reverse }}
       <tr>
-        <td class="time-list__date">{{ partial "date" .Date }}</td>
+        <td class="time-list__date">{{ partial "post-dates.html" . }}</td>
         <td class="time-list__title"><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a></td>
       </tr>
       {{ end }}

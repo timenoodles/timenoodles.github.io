@@ -36,6 +36,13 @@ body {
   line-break: strict;
 }
 
+/* Modified date shown as a second, quieter line in post listings */
+.time-list__date .lastmod {
+  display: block;
+  font-size: var(--font-size-small);
+  color: var(--color-text-muted);
+}
+
 /* Japanese spans are tagged with lang="ja" in Markdown for accessibility;
    typography is inherited from the body stack above. */
 
