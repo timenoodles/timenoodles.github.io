@@ -26,6 +26,8 @@ title: "Lists"
 - The Conquest of Happiness; Bertand Russell
 - A Man for All Markets: From Las Vegas to Wall Street, How I Beat the Dealer and the Market; Edward O. Thorp
 - Designing Games: A Guide to Engineering Experiences; Tynan Sylvester
+- The Way of the Househusband (極主夫道); Kousuke Oono
+- Angel Densetsu (エンジェル伝説); Norihiro Yagi
 
 ### 2024
 
