@@ -4,6 +4,10 @@ title = 'Kenji'
 theme = 'shibui'
 enableGitInfo = true
 
+# Sem "Table of contents" por padrão; uma página religa com `toc: true` no front matter
+[cascade.params]
+  toc = false
+
 [markup]
   [markup.goldmark.renderer]
     unsafe = true
