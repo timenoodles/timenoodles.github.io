@@ -39,8 +39,9 @@ body {
 /* Japanese spans are tagged with lang="ja" in Markdown for accessibility;
    typography is inherited from the body stack above. */
 
-/* Centraliza as células de dados para alinhar com o cabeçalho (# / Title / Year) */
-table td {
+/* Centraliza as células de dados para alinhar com o cabeçalho (# / Title / Year).
+   Exclui .time-list, cujos títulos de post ficam à esquerda. */
+table:not(.time-list) td {
   text-align: center;
 }
 
