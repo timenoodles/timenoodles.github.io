@@ -33,20 +33,49 @@ Google Fonts, varre `content/**/*.md` e atualiza os arquivos gerados. A licença
 SIL OFL está em `static/fonts/OFL.txt`. Trechos em japonês no Markdown devem
 ser envolvidos em `<span lang="ja">…</span>`.
 
-## Capas das listas
+## Imagens
 
-`content/lists/_index.md` mostra uma grade de capas de livros e mangá. A grade
-é o shortcode `{{% gallery %}}` (`layouts/shortcodes/gallery.html`, estilizado
-em `assets/css/custom.css`); cada imagem é um `![título](/covers/arquivo.png)`
-e vira um `<figure>` com o título embaixo. Os PNGs ficam em `static/covers/`.
+Padrão do blog (modelo do *Low-tech Magazine*): toda imagem de conteúdo — foto,
+capa, ilustração — é um **PNG em tons de cinza com dither ordenado de 4
+níveis**, na largura em que aparece (~400px no conteúdo). Assim ela fica leve e
+combina com o layout.
 
-As capas seguem o padrão low-tech (modelo do *Low-tech Magazine*): tons de
-cinza com dither ordenado de 4 níveis, geradas com o `tools/dither.py` da wiki
-pessoal (`python3 tools/dither.py <origem|URL> <destino.png>`); o original
-baixado não é versionado. Fontes usadas: Open Library
+Gere com o script do próprio repo e guarde em `static/`:
+
+```bash
+python3 scripts/dither.py <origem|URL> static/covers/<slug>.png
+```
+
+O original baixado **não** é versionado; só o PNG dithered entra no repo.
+Referencie no Markdown como `![texto](/caminho/arquivo.png)` — o tema embrulha a
+imagem num `<figure>` com o texto como legenda.
+
+**Grade de capas:** o shortcode `{{% gallery %}}` (`layouts/shortcodes/
+gallery.html`, estilizado em `assets/css/custom.css`) põe as figuras numa grade
+responsiva. Uma imagem por linha, com linha em branco entre elas:
+
+```markdown
+{{% gallery %}}
+
+![Título](/covers/arquivo.png)
+
+![Outro](/covers/outro.png)
+
+{{% /gallery %}}
+```
+
+**Exceção:** diagramas e capturas de tela com texto — o dither atrapalha a
+leitura; use SVG ou PNG normal.
+
+Depende do ImageMagick (`magick`). Utilitário para processar uma pasta de
+originais de uma vez: `python3 scripts/dither.py --inbox <dir>`.
+
+### Capas das listas
+
+`content/lists/_index.md` usa o padrão acima. Fontes das capas: Open Library
 (`covers.openlibrary.org`, por id), AniList (mangá, capa do volume 1) e
-Wikipedia (Take Ivy).
+Wikipedia (Take Ivy). Quatro títulos ficaram sem capa por falta de imagem na
+fonte: *Yodo dono no nikki*, *Riichi Book I*, *O Anel de Giges* e *No
+Surrender*.
 
-Quatro títulos ficaram sem capa por falta de imagem na fonte: *Yodo dono no
-nikki*, *Riichi Book I*, *O Anel de Giges* e *No Surrender*.
 
