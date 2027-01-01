@@ -71,8 +71,10 @@ Depende do ImageMagick (`magick`). Utilitário para processar uma pasta de
 originais de uma vez: `python3 scripts/dither.py --inbox <dir>`.
 
 Fontes das capas: Open Library (`covers.openlibrary.org`, por id), AniList
-(mangá, capa do volume 1) e Wikipedia (Take Ivy). Quatro títulos ficaram sem
-capa por falta de imagem na fonte: *Yodo dono no nikki*, *Riichi Book I*, *O
-Anel de Giges* e *No Surrender*.
+(mangá, capa do volume 1) e Wikipedia (Take Ivy, Guwange); Steam
+(`library_600x900` para os jogos de PC; `header` nos dois sem retrato). Sem
+capa por falta de imagem na fonte — livros: *Yodo dono no nikki*, *Riichi Book
+I*, *O Anel de Giges*, *No Surrender*; jogos: *Riichi Mahjong* e *Chess
+(Lichess)*.
 
 

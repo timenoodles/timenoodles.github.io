@@ -130,14 +130,32 @@ title: "Lists"
 ### 2026
 
 - Balatro; PC
+
+  ![](/covers/balatro.png)
 - Kaizen; PC
+
+  ![](/covers/kaizen.png)
 - Gato Roboto; PC
+
+  ![](/covers/gato-roboto.png)
 - Well Dweller; PC
+
+  ![](/covers/well-dweller.png)
 - Guwange; Arcade
+
+  ![](/covers/guwange.png)
 - Bloodstained: Ritual of the Night; PC
+
+  ![](/covers/bloodstained.png)
 - Vampire Crawlers; PC
+
+  ![](/covers/vampire-crawlers.png)
 - Dungeon Encounters; PC
+
+  ![](/covers/dungeon-encounters.png)
 - Shapez.io, PC
+
+  ![](/covers/shapez.png)
 
 ### 2025
 
