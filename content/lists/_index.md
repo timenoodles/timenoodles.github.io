@@ -161,9 +161,13 @@ title: "Lists"
 
 - Riichi Mahjong (リーチ麻雀); PC - Mahjong Soul/Riichi City/Tenhou
 
+  ![](/covers/riichi-mahjong.png)
+
 ### 2024
 
 - Chess (Lichess)
+
+  ![](/covers/chess.png)
 
 
 ## Movies/TV
