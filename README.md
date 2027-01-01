@@ -48,21 +48,21 @@ python3 scripts/dither.py <origem|URL> static/covers/<slug>.png
 
 O original baixado **não** é versionado; só o PNG dithered entra no repo.
 Referencie no Markdown como `![texto](/caminho/arquivo.png)` — o tema embrulha a
-imagem num `<figure>` com o texto como legenda.
+imagem num `<figure>` com o texto como legenda (com `![]` vazio, sai sem
+legenda).
 
-**Grade de capas:** o shortcode `{{% gallery %}}` (`layouts/shortcodes/
-gallery.html`, estilizado em `assets/css/custom.css`) põe as figuras numa grade
-responsiva. Uma imagem por linha, com linha em branco entre elas:
+**Capas das listas:** em `content/lists/_index.md` cada capa fica **abaixo do
+nome do livro**, em coluna única (~220px, alinhada à esquerda), sem legenda:
 
 ```markdown
-{{% gallery %}}
+- Título; autor
 
-![Título](/covers/arquivo.png)
-
-![Outro](/covers/outro.png)
-
-{{% /gallery %}}
+  ![](/covers/arquivo.png)
 ```
+
+O estilo fica em `.page-lists` (`assets/css/custom.css`); o
+`layouts/_default/list.html` envolve o conteúdo da seção num
+`<div class="page-{section}">` para escopar esse CSS.
 
 **Exceção:** diagramas e capturas de tela com texto — o dither atrapalha a
 leitura; use SVG ou PNG normal.
@@ -70,12 +70,9 @@ leitura; use SVG ou PNG normal.
 Depende do ImageMagick (`magick`). Utilitário para processar uma pasta de
 originais de uma vez: `python3 scripts/dither.py --inbox <dir>`.
 
-### Capas das listas
-
-`content/lists/_index.md` usa o padrão acima. Fontes das capas: Open Library
-(`covers.openlibrary.org`, por id), AniList (mangá, capa do volume 1) e
-Wikipedia (Take Ivy). Quatro títulos ficaram sem capa por falta de imagem na
-fonte: *Yodo dono no nikki*, *Riichi Book I*, *O Anel de Giges* e *No
-Surrender*.
+Fontes das capas: Open Library (`covers.openlibrary.org`, por id), AniList
+(mangá, capa do volume 1) e Wikipedia (Take Ivy). Quatro títulos ficaram sem
+capa por falta de imagem na fonte: *Yodo dono no nikki*, *Riichi Book I*, *O
+Anel de Giges* e *No Surrender*.
 
 
