@@ -53,6 +53,38 @@ h5:not(.manual-number)::before {
   content: none;
 }
 
+/* Galeria de capas (shortcode {{% gallery %}}): grade responsiva de
+   capas retrato, com o título (figcaption) embaixo. */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: var(--spacing-md);
+  margin: var(--spacing-base) 0;
+  align-items: start;
+}
+
+.gallery figure {
+  margin: 0;
+}
+
+/* O Goldmark embrulha cada imagem num <p>; o parser fecha esse <p> ao
+   encontrar o <figure>, deixando um <p> vazio. Some com eles: a grade só
+   quer as <figure>. */
+.gallery p {
+  display: none;
+}
+
+.gallery img {
+  aspect-ratio: 2 / 3;
+  object-fit: cover;
+  width: 100%;
+  margin: 0;
+}
+
+.gallery figcaption {
+  margin-top: var(--spacing-xs);
+}
+
 /* Enhanced Table of Contents Styling */
 .toc {
   position: relative;

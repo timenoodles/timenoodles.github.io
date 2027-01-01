@@ -4,6 +4,76 @@ title: "Lists"
 
 ## Books
 
+{{% gallery %}}
+
+![Hyouge Mono](/covers/hyouge-mono.png)
+
+![Hirayasumi](/covers/hirayasumi.png)
+
+![Akane-banashi](/covers/akane-banashi.png)
+
+![The Unknown Craftsman](/covers/unknown-craftsman.png)
+
+![Absence](/covers/absence.png)
+
+![Take Ivy](/covers/take-ivy.png)
+
+![Ametora](/covers/ametora.png)
+
+![Japan's Dietary Transition](/covers/dietary-transition.png)
+
+![The Invisible Actor](/covers/invisible-actor.png)
+
+![Everyday Things in Premodern Japan](/covers/everyday-things.png)
+
+![The Simplicity Shift](/covers/simplicity-shift.png)
+
+![Spelunky](/covers/spelunky.png)
+
+![Sceptical Essays](/covers/sceptical-essays.png)
+
+![The Conquest of Happiness](/covers/conquest-of-happiness.png)
+
+![A Man for All Markets](/covers/man-for-all-markets.png)
+
+![Designing Games](/covers/designing-games.png)
+
+![The Way of the Househusband](/covers/househusband.png)
+
+![Angel Densetsu](/covers/angel-densetsu.png)
+
+![Indiscrete Thoughts](/covers/indiscrete-thoughts.png)
+
+![How to Measure Anything](/covers/how-to-measure.png)
+
+![Japanese Woodblock Prints](/covers/woodblock-prints.png)
+
+![Antifragile](/covers/antifragile.png)
+
+![Skin in the Game](/covers/skin-in-the-game.png)
+
+![Seeking Wisdom](/covers/seeking-wisdom.png)
+
+![The Black Swan](/covers/black-swan.png)
+
+![The Ten Equations That Rule the World](/covers/ten-equations.png)
+
+![Models of a Man](/covers/models-of-a-man.png)
+
+![Squares and Sharps](/covers/squares-and-sharps.png)
+
+![A Philosophy of Walking](/covers/philosophy-of-walking.png)
+
+![Murakami T](/covers/murakami-t.png)
+
+![Japanese Proverbs](/covers/japanese-proverbs.png)
+
+![Codes of the Underworld](/covers/codes-of-the-underworld.png)
+
+![Musashi](/covers/musashi.png)
+
+{{% /gallery %}}
+
 ### 2026
 
 - Hyouge Mono (へうげもの); Yamada Yoshihiro
