@@ -73,6 +73,15 @@ title: "Lists"
 - Dungeon Encounters; PC
 - Shapez.io, PC
 
+### 2025
+
+- Riichi Mahjong (リーチ麻雀); PC - Mahjong Soul/Riichi City/Tenhou
+
+### 2024
+
+- Chess (Lichess)
+
+
 ## Movies/TV
 
 ### 2026
