@@ -176,7 +176,7 @@ title: "Lists"
 
 - Fantasy Premier League (FPL)
 
-  ![](/covers/fpl.png)
+  ![](/covers/fpl.png?v=2)
 
 
 
