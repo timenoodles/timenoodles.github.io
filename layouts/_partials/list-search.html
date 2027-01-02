@@ -13,7 +13,8 @@
 </form>
 <p class="list-search__empty" hidden>sem resultados.</p>
 <script>
-  (() => {
+  // A listagem vem depois deste script no DOM; espera o parse terminar.
+  document.addEventListener("DOMContentLoaded", () => {
     const input = document.getElementById("list-search");
     const root = document.querySelector(".page-lists");
     if (!input || !root) return;
@@ -73,5 +74,5 @@
     };
 
     input.addEventListener("input", apply);
-  })();
+  });
 </script>
