@@ -1,0 +1,77 @@
+{{- /* Busca client-side da Lista (content/lists): filtra os itens já renderizados,
+    sem índice nem dependência. Só entra na página com .Section == "lists". */ -}}
+<form class="list-search" role="search" onsubmit="return false">
+  <span class="list-search__prompt" aria-hidden="true">/</span>
+  <input
+    id="list-search"
+    type="search"
+    placeholder="filter list…"
+    aria-label="Filtrar lista"
+    autocomplete="off"
+    spellcheck="false"
+  />
+</form>
+<p class="list-search__empty" hidden>sem resultados.</p>
+<script>
+  (() => {
+    const input = document.getElementById("list-search");
+    const root = document.querySelector(".page-lists");
+    if (!input || !root) return;
+
+    const norm = (s) =>
+      s.toLowerCase().normalize("NFD").replace(/\p{Diacritic}/gu, "");
+
+    const nodes = [...root.children].filter((n) =>
+      ["H2", "H3", "UL"].includes(n.tagName)
+    );
+
+    // Categorias (H2) -> anos (H3) -> listas (UL), para esconder títulos vazios.
+    const cats = [];
+    let cat = null;
+    let year = null;
+    for (const n of nodes) {
+      if (n.tagName === "H2") {
+        cat = { node: n, years: [] };
+        year = null;
+        cats.push(cat);
+      } else if (n.tagName === "H3") {
+        year = { node: n, lists: [] };
+        if (cat) cat.years.push(year);
+      } else if (n.tagName === "UL" && year) {
+        year.lists.push(n);
+      }
+    }
+
+    const empty = document.querySelector(".list-search__empty");
+
+    const apply = () => {
+      const q = norm(input.value.trim());
+      let total = 0;
+
+      for (const ul of nodes.filter((n) => n.tagName === "UL")) {
+        let hits = 0;
+        for (const li of ul.children) {
+          const match = !q || norm(li.textContent).includes(q);
+          li.classList.toggle("hidden", !match);
+          if (match) hits++;
+        }
+        ul.classList.toggle("hidden", Boolean(q) && hits === 0);
+        total += hits;
+      }
+
+      for (const c of cats) {
+        let visible = false;
+        for (const y of c.years) {
+          const v = y.lists.some((ul) => !ul.classList.contains("hidden"));
+          y.node.classList.toggle("hidden", Boolean(q) && !v);
+          visible = visible || v;
+        }
+        c.node.classList.toggle("hidden", Boolean(q) && !visible);
+      }
+
+      if (empty) empty.hidden = !(q && total === 0);
+    };
+
+    input.addEventListener("input", apply);
+  })();
+</script>

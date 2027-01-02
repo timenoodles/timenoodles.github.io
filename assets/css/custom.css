@@ -72,6 +72,51 @@ h5:not(.manual-number)::before {
   display: none;
 }
 
+/* Nota dos itens de content/lists: pontos + score, discreta. */
+.page-lists .rating {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-small);
+  color: var(--color-text-muted);
+}
+
+/* Busca da lista: campo discreto estilo terminal. */
+.list-search {
+  display: flex;
+  align-items: baseline;
+  gap: 0.5em;
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-small);
+  margin: calc(var(--spacing-base) * 1.5) 0;
+}
+
+.list-search__prompt {
+  color: var(--color-text-muted);
+}
+
+.list-search input {
+  flex: 1;
+  font: inherit;
+  color: var(--color-text-primary);
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  padding: 0.2em 0;
+}
+
+.list-search input:focus {
+  border-bottom-color: var(--color-text-muted);
+}
+
+.list-search__empty {
+  font-family: var(--font-family-mono);
+  font-size: var(--font-size-small);
+  color: var(--color-text-muted);
+}
+
+.hidden {
+  display: none;
+}
+
 /* Enhanced Table of Contents Styling */
 .toc {
   position: relative;

@@ -2,6 +2,8 @@
 title: "Lists"
 ---
 
+<!-- Nota (linha abaixo do título): <span class="rating">●●●●●●●●○○ 8/10</span> — 10 pontos, inteiro 0-10 -->
+
 ## Books
 
 ### 2026
@@ -168,6 +170,14 @@ title: "Lists"
 - Chess (Lichess)
 
   ![](/covers/chess.png)
+
+
+### 2022
+
+- Fantasy Premier League (FPL)
+
+  ![](/covers/fpl.png)
+
 
 
 ## Movies/TV

@@ -1,5 +1,6 @@
 {{ define "main" }}
     <h1>{{ .Title }}</h1>
+    {{ if eq .Section "lists" }}{{ partial "list-search.html" . }}{{ end }}
     <div class="page-{{ .Section }}">
     {{ .Content }}
     </div>
