@@ -215,3 +215,5 @@ title: "Lists"
 
   ![](/covers/ryomaden.png)
 - Gag Manga Biyori (ギャグマンガ日); 2005
+
+  ![](/covers/gag-manga-biyori.png)
