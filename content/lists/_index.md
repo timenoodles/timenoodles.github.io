@@ -185,13 +185,33 @@ title: "Lists"
 ### 2026
 
 - Strategist Kanbei (軍師官兵衛); 2014
+
+  ![](/covers/strategist-kanbei.png)
 - Aoi Tokugawa Sandai (葵~德川三代); 2000
+
+  ![](/covers/aoi-tokugawa-sandai.png)
 - Beach Boys (ビーチボーイズ); 1997
+
+  ![](/covers/beach-boys.png)
 - Did Someone Happen to Mention Me? (俺のこと、なんか言ってた？); 2026
+
+  ![](/covers/did-someone-happen-to-mention-me.png)
 - Last Samurai Standing (イクサガミ ); 2025
+
+  ![](/covers/last-samurai-standing.png)
 - Kirin ga Kuru (麒麟がくる); 2000
+
+  ![](/covers/kirin-ga-kuru.png)
 - Hirayasumi (ひらやすみ); 2025
+
+  ![](/covers/hirayasumi-tv.png)
 - The Honest Realtor (正直不動産); 2022
+
+  ![](/covers/the-honest-realtor.png)
 - Sanctuary (サンクチュアリ -聖域-); 2023
+
+  ![](/covers/sanctuary.png)
 - Ryomaden (龍馬伝); 2010
+
+  ![](/covers/ryomaden.png)
 - Gag Manga Biyori (ギャグマンガ日); 2005
